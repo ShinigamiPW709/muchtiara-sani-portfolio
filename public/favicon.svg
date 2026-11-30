@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" fill="#000000" />
+  <rect x="4" y="4" width="56" height="56" fill="#7B1C24" stroke="#A3232F" stroke-width="1.5" />
+  <text x="32" y="43" font-family="'Big Shoulders Display', 'Arial Black', sans-serif" font-size="28" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">MS</text>
+</svg>

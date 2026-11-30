@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "title": "Muchtiara Sani | Portofolio Sains Informasi & Data Terstruktur",
+    "description": "Portofolio Muchtiara Sani, mahasiswi S1 Sains Informasi di UPN Veteran Jakarta. Fokus pada data terstruktur, pemodelan Microsoft Excel, administrasi operasional, dan analisis proses."
+  },
+  "nav": {
+    "name": "Muchtiara Sani",
+    "about": "Tentang",
+    "projects": "Proyek",
+    "experience": "Pengalaman",
+    "contact": "Kontak",
+    "toggleLangAria": "Ganti bahasa antara Bahasa Inggris dan Bahasa Indonesia",
+    "openMenuAria": "Buka menu navigasi utama",
+    "closeMenuAria": "Tutup menu navigasi utama",
+    "skipLink": "Loncat ke konten utama"
+  },
+  "hero": {
+    "outlineWord": "PORTOFOLIO",
+    "name": "Muchtiara Sani",
+    "tagline": "Mahasiswi Sains Informasi yang mengelola data, anggaran, dan dokumen operasional menjadi sistem kerja yang terstruktur dan efisien.",
+    "subRole": "Data & Spreadsheet • Administrasi Operasional • Analisis Proses",
+    "ctaLabel": "Hubungi Saya",
+    "cvLabel": "Unduh CV (PDF)"
+  },
+  "marquee": [
+    "Dokumentasi.",
+    "Data Terstruktur.",
+    "Koordinasi Proses.",
+    "Analisis Proses Bisnis.",
+    "Pemodelan Spreadsheet.",
+    "Evaluasi Sistem."
+  ],
+  "about": {
+    "sectionTitle": "Tentang",
+    "leadText": "Mahasiswi S1 Sains Informasi di Universitas Pembangunan Nasional \"Veteran\" Jakarta dengan pengalaman proyek dalam pengelolaan data terstruktur, penyusunan anggaran, evaluasi sistem, dan koordinasi operasional. Tersertifikasi Microsoft Excel tingkat Expert, dengan keahlian praktis dalam pivot table, fungsi lookup, dan dashboard reporting. Terbiasa menyusun proposal resmi, mengelola dokumen organisasi, dan merapikan data operasional untuk mendukung pengambilan keputusan yang lebih cepat dan akurat.",
+    "highlightTitle": "Mengapa Saya Cocok",
+    "highlightItems": [
+      "Microsoft Excel Expert Certified: pivot table, dashboard, dan macro untuk pengolahan data operasional",
+      "Pengalaman mengelola anggaran proyek Rp7.000.000: perencanaan, alokasi, dan pelaporan",
+      "Administrasi organisasi nyata: surat resmi, proposal donatur, dan laporan pertanggungjawaban",
+      "Framework analitis SWOT & ADDIE: evaluasi sistem dan rekomendasi strategis berbasis data"
+    ],
+    "educationTitle": "Pendidikan",
+    "university": "Universitas Pembangunan Nasional \"Veteran\" Jakarta",
+    "major": "Sains Informasi",
+    "period": "2024 hingga sekarang",
+    "gpa": "IPK 3.77 / 4.00",
+    "courseworkTitle": "Mata Kuliah Relevan",
+    "coursework": [
+      "Informetrics",
+      "Information Retrieval",
+      "Information Architecture",
+      "Innovation Management & Information Planning",
+      "Database Management"
+    ],
+    "locationTitle": "Lokasi",
+    "location": "Jakarta Barat, Indonesia",
+    "internshipNote": "Tersedia untuk Magang Universitas 6 Bulan (Mulai Feb 2027)"
+  },
+  "projects": {
+    "sectionTitle": "Proyek Unggulan",
+    "sectionSubtitle": "Studi kasus terpilih meliputi analisis alur proses, pemetaan sistem, perencanaan anggaran, dan evaluasi strategis enterprise.",
+    "items": [
+      {
+        "id": "basoeki",
+        "title": "Museum Basoeki Abdullah Digital Signage",
+        "period": "Agu hingga Des 2025",
+        "role": "Analisis Alur Proses & Pemetaan Sistem",
+        "what": "Menganalisis alur proses perjalanan pengunjung museum dan memetakan arsitektur sistem informasi menggunakan Miro. Membangun puluhan wireframe dan prototipe sistem penunjuk arah (wayfinding) di Figma berdasarkan validasi data observasi lapangan, mencakup denah lantai, area transit, dan antarmuka auditorium.",
+        "outcome": "Menghasilkan pemetaan alur proses komprehensif yang telah divalidasi terhadap data perjalanan pengunjung aktual di lapangan.",
+        "tools": ["Miro", "Figma"]
+      },
+      {
+        "id": "stooday",
+        "title": "STOODAY (Study? Start From Today)",
+        "period": "Mar hingga Jul 2026",
+        "role": "Riset Kebutuhan Pengguna & Manajemen Proyek Tim",
+        "what": "Melaksanakan riset kebutuhan pengguna melalui wawancara terstruktur dan survei, kemudian menganalisis data temuan untuk merancang alur proses dan prototipe aplikasi produktivitas belajar di Figma. Mengoordinasikan tim dalam pengembangan identitas visual merek, termasuk perancangan logo dan maskot.",
+        "outcome": "Menghasilkan prototipe mobile utuh berbasis data riset pengguna serta mengoordinasikan deliverables tim secara tepat waktu.",
+        "tools": ["Figma"]
+      },
+      {
+        "id": "parenthink",
+        "title": "Parenthink App Proposal",
+        "period": "Sep 2025 hingga Apr 2026",
+        "role": "Perencanaan Anggaran & Penyusunan Proposal Bisnis",
+        "what": "Menyusun dan mengelola anggaran proyek senilai Rp7.000.000 dengan alokasi operasional terstruktur untuk pengajuan proposal resmi. Berkontribusi dalam analisis kebutuhan stakeholder dan perencanaan fitur platform digital pemantauan tumbuh kembang anak.",
+        "outcome": "Menyelesaikan proposal pendanaan proyek menyeluruh dengan perencanaan anggaran operasional Rp7.000.000 yang terstruktur dan akuntabel.",
+        "tools": ["Google Workspace", "Microsoft Excel"]
+      },
+      {
+        "id": "indosat",
+        "title": "Innovation Management & Information Planning, PT Indosat Ooredoo Hutchison",
+        "period": "Okt 2025",
+        "role": "Evaluasi Sistem & Analisis Strategis",
+        "what": "Mengobservasi dan menganalisis 12 produk manajemen informasi dan inovasi (AI, IoT, VR) di Marvelous Xperience Center milik Indosat melalui observasi langsung dan wawancara. Menerapkan kerangka kerja ADDIE dan analisis SWOT untuk mengevaluasi strategi inovasi dan menyusun rekomendasi strategis bersama tim.",
+        "outcome": "Menyusun bersama laporan evaluasi strategis yang memuat analisis SWOT dan rekomendasi konkret bagi adopsi inovasi tingkat enterprise.",
+        "tools": ["Microsoft Word", "Microsoft PowerPoint"]
+      }
+    ],
+    "moreCourseworkTitle": "Tugas Kuliah & Kajian Akademis Lainnya",
+    "moreCourseworkSubtitle": "Catatan ringkas penelitian akademis, tinjauan kritis, dan observasi lapangan.",
+    "moreCoursework": [
+      {
+        "id": "pjbl",
+        "title": "Project-Based Learning: Educational Campaigns",
+        "period": "Apr hingga Jun 2025",
+        "course": "Komunikasi Komunitas",
+        "description": "Meneliti dan memproduksi materi visual berbasis riset untuk edukasi masyarakat tentang etika media digital dan pembinaan karakter bangsa."
+      },
+      {
+        "title": "Bibliometric Analysis Critical Review: Postoperative Pancreatic Fistula Research",
+        "period": "Jun 2026",
+        "course": "Informetrics",
+        "description": "Meninjau secara kritis studi bibliometrik terpublikasi menggunakan data Web of Science dan Scopus dengan visualisasi jaringan VOSviewer. Mengidentifikasi keterbatasan metodologis seperti cakupan basis data, bias bahasa, dan standardisasi rentang sitasi, serta mengajukan usulan perbaikan konkret."
+      },
+      {
+        "title": "Kampung Lio Multicultural Heritage Collection",
+        "period": "Des 2025",
+        "course": "Information Retrieval",
+        "description": "Melakukan observasi lapangan dan wawancara mengenai sistem temu kembali informasi pada arsip warisan budaya digital (Olama); mengevaluasi presisi pengindeksan, pemrosesan kueri kata kunci, dan struktur metadata."
+      },
+      {
+        "title": "Observation Report: Social Media Ecology at Museum Penerangan TMII",
+        "period": "Mar 2026",
+        "course": "Komunikasi Berbantuan Komputer",
+        "description": "Menyelesaikan observasi lapangan dan wawancara daring dengan tim hubungan masyarakat museum; menyusun laporan komprehensif bersama mengenai strategi konten, keterlibatan audiens, dan alur komunikasi."
+      }
+    ]
+  },
+  "skills": {
+    "sectionTitle": "Keahlian & Alat",
+    "sectionSubtitle": "Fondasi analitis terstruktur, disiplin dokumentasi, dan kemampuan riset berbasis data.",
+    "groups": [
+      {
+        "name": "Data & Spreadsheet",
+        "tools": ["Microsoft Excel", "VBA Macros", "Tableau", "KNIME"],
+        "items": [
+          "Microsoft Excel (pivot table, VLOOKUP, Index Match, dashboard, formula dan fungsi, validasi data)",
+          "VBA macro tingkat dasar",
+          "Tableau Desktop (visualisasi data & dashboard dasar)",
+          "KNIME Analytics Platform"
+        ]
+      },
+      {
+        "name": "Dokumen & Koordinasi",
+        "tools": ["Microsoft Word", "Microsoft PowerPoint", "Google Workspace"],
+        "items": [
+          "Microsoft Word & Microsoft PowerPoint",
+          "Google Workspace (Docs, Sheets, Slides)",
+          "Proposal resmi & laporan pertanggungjawaban (LPJ)",
+          "Susunan acara (rundown) & koordinasi operasional",
+          "Pelacakan anggaran & rekonsiliasi pengeluaran"
+        ]
+      },
+      {
+        "name": "Analisis & Riset",
+        "tools": ["Figma", "Miro", "Canva"],
+        "items": [
+          "Riset kebutuhan pengguna / stakeholder & wawancara terstruktur",
+          "Pemetaan alur proses (process mapping) & analisis sistem",
+          "Evaluasi menggunakan framework analitis (SWOT, ADDIE)",
+          "Visualisasi data & penyajian temuan",
+          "Figma, Miro, dan Canva untuk pemetaan proses dan presentasi visual"
+        ]
+      }
+    ],
+    "workingStyleTitle": "Gaya Kerja & Kolaborasi",
+    "workingStyleItems": [
+      "Manajemen waktu & kepatuhan tenggat",
+      "Komunikasi tertulis dan verbal yang lugas",
+      "Pola pikir analitis dengan logika terstruktur",
+      "Ketelitian mendalam terhadap rincian data",
+      "Pemecahan masalah berbasis akar penyebab",
+      "Kolaborasi tim lintas fungsi",
+      "Kepatuhan terhadap SOP dan prosedur administratif",
+      "Pengelolaan data sensitif secara teliti dan terjaga kerahasiaannya"
+    ]
+  },
+  "organization": {
+    "sectionTitle": "Organisasi & Pengabdian",
+    "sectionSubtitle": "Rekam jejak kepemimpinan, administrasi publik, dan koordinasi operasional (terbaru lebih dahulu).",
+    "items": [
+      {
+        "order": "01",
+        "role": "Sekretaris Umum",
+        "organization": "Karang Taruna Rusun Pulo Jahe",
+        "period": "2025 hingga 2026",
+        "description": "Mengelola administrasi organisasi termasuk surat undangan resmi, proposal donatur, dan laporan pertanggungjawaban kegiatan. Mengompilasi data demografis warga dan keuangan di Microsoft Excel untuk merapikan pendataan dan pelaporan."
+      },
+      {
+        "order": "02",
+        "role": "Koordinator Acara",
+        "organization": "Program Pengabdian Kepada Masyarakat (Abdimas 2025)",
+        "period": "Nov hingga Des 2025",
+        "description": "Mengoordinasikan tim lintas fungsi untuk kegiatan edukasi kesehatan masyarakat tentang pencegahan hipertensi, mencakup logistik, penjadwalan, dan penyampaian materi edukasi."
+      },
+      {
+        "order": "03",
+        "role": "Panitia Acara",
+        "organization": "Peringatan Hari Kemerdekaan RI",
+        "period": "Agu 2025",
+        "description": "Menyusun susunan acara (rundown), menyelenggarakan perlombaan dan kegiatan warga, mengoordinasikan logistik lokasi, dan mencatat data pendaftaran peserta."
+      }
+    ]
+  },
+  "certifications": {
+    "sectionTitle": "Sertifikasi",
+    "sectionSubtitle": "Program pelatihan terverifikasi dan penilaian kemahiran standar industri.",
+    "items": [
+      {
+        "id": "excel",
+        "title": "Intensive 3-Week Microsoft Excel Bootcamp",
+        "issuer": "KarirNex by Ebizmark",
+        "period": "Jun 2026",
+        "badge": "Peringkat Kemahiran Expert",
+        "hours": "20 Jam Pelatihan",
+        "details": "Sel dan rentang data, formula dan fungsi, VLOOKUP dan Index Match, validasi data, pivot table, dashboard pelaporan, VBA macro dasar."
+      },
+      {
+        "id": "ibmData",
+        "title": "Getting Started with Data (Earn a credential!)",
+        "issuer": "IBM SkillsBuild",
+        "period": "Agu 2026",
+        "badge": "Kredensial Dasar Data",
+        "hours": "Kredensial Mandiri",
+        "details": "Literasi data, konsep pengelolaan data terstruktur, siklus pengolahan data, serta fondasi analisis untuk pengambilan keputusan."
+      },
+      {
+        "id": "ibmTableau",
+        "title": "Introduction to Tableau Desktop",
+        "issuer": "IBM SkillsBuild",
+        "period": "Agu 2026",
+        "badge": "Visualisasi Data & BI",
+        "hours": "1 Jam Pelatihan",
+        "details": "Koneksi sumber data, pembuatan grafik analitis, dashboard interaktif, dan penyajian visual laporan bisnis di Tableau Desktop."
+      },
+      {
+        "id": "ibmGranite",
+        "title": "Classifying Data Using IBM Granite",
+        "issuer": "IBM SkillsBuild",
+        "period": "Agu 2026",
+        "badge": "Klasifikasi Data & AI",
+        "hours": "1,5 Jam Pelatihan",
+        "details": "Klasifikasi data otomatis, alur kategorisasi informasi, dan pelabelan dataset terstruktur menggunakan IBM Granite."
+      },
+      {
+        "id": "canva",
+        "title": "Pelatihan Design Digital: Innovative Design with Canva Apps",
+        "issuer": "BEMP Pendidikan IPS, Universitas Negeri Jakarta",
+        "period": "Jun 2026",
+        "badge": "Komunikasi Visual Digital",
+        "hours": "Peserta Terverifikasi",
+        "details": "Integrasi Canva Apps untuk penyusunan materi presentasi terstruktur, media edukasi komunitas, dan tata letak dokumen visual."
+      }
+    ]
+  },
+  "contact": {
+    "outlineWord": "KONTAK",
+    "sectionTitle": "Hubungi Saya",
+    "leadText": "Terbuka untuk program magang universitas 6 bulan mulai Februari 2027, dengan minat khusus di bidang Human Resource Management, Procurement, dan Business Analysis di industri FMCG.",
+    "emailLabel": "Email Langsung",
+    "linkedinLabel": "LinkedIn",
+    "instagramLabel": "Instagram",
+    "locationLabel": "Lokasi Domisili",
+    "location": "Jakarta Barat, Indonesia",
+    "labels": {
+      "roleTarget": "Ketersediaan Magang",
+      "roleValue": "Feb 2027 (6 Bulan)",
+      "educationSummary": "UPN \"Veteran\" Jakarta, Sains Informasi",
+      "focusDisciplines": "HR Operations, Procurement, Business Analysis"
+    },
+    "copyright": "© Muchtiara Sani. Dibuat sebagai portofolio editorial statis."
+  },
+  "assetsAlt": {
+    "heroBgAlt": "Latar belakang garis cahaya motion-blur hitam putih transit perkotaan",
+    "heroCutoutAlt": "Potret Muchtiara Sani yang tumpang tindih dengan tipografi",
+    "aboutPortraitAlt": "Foto potret Muchtiara Sani yang tertempel pada pita kertas editorial",
+    "basoekiCoverAlt": "Wireframe sistem wayfinding interaktif digital signage untuk Museum Basoeki Abdullah",
+    "basoekiDetailAlt": "Prototipe antarmuka denah lantai dan alur pengunjung mendalam di Figma",
+    "stoodayCoverAlt": "Layar antarmuka aplikasi produktivitas belajar STOODAY dan wireframe seluler",
+    "stoodayDetailAlt": "Maskot identitas merek dan komponen alur kerja interaktif di Figma",
+    "parenthinkCoverAlt": "Ringkasan proposal aplikasi pengasuhan digital Parenthink dan arsitektur fitur",
+    "parenthinkDetailAlt": "Rincian anggaran proyek dan spreadsheet target capaian operasional",
+    "indosatCoverAlt": "Observasi tim di Marvelous Xperience Center PT Indosat Ooredoo Hutchison",
+    "indosatDetailAlt": "Dokumen laporan matriks kerangka kerja analitis ADDIE dan SWOT",
+    "pjbl1Alt": "Kegiatan edukasi kelas Project-Based Learning Komunikasi Komunitas oleh mahasiswa UPNVJ",
+    "pjbl2Alt": "Pameran poster dan materi visual Project-Based Learning program studi Sains Informasi",
+    "orgPuloJaheAlt": "Dokumen LPJ, struktur kepanitiaan, dan rincian anggaran Karang Taruna Rusun Pulo Jahe",
+    "orgAbdimasAlt": "Koordinasi kegiatan pengabdian masyarakat lintas fungsi mengenai pencegahan hipertensi",
+    "orgHutRiAlt": "Foto tim panitia peringatan Hari Kemerdekaan RI di lingkungan Rusun Pulo Jahe",
+    "certExcelAlt": "Sertifikat Kelulusan: Intensive 3-Week Microsoft Excel Bootcamp (Peringkat Expert)",
+    "certIbmDataAlt": "Sertifikat IBM SkillsBuild: Getting Started with Data",
+    "certIbmTableauAlt": "Sertifikat IBM SkillsBuild: Introduction to Tableau Desktop",
+    "certIbmGraniteAlt": "Sertifikat IBM SkillsBuild: Classifying Data Using IBM Granite",
+    "certCanvaAlt": "Sertifikat Pelatihan Design Digital: Innovative Design with Canva Apps (UNJ)",
+    "ogImageAlt": "Muchtiara Sani | Portofolio Pribadi Sains Informasi, Excel, dan Dokumentasi"
+  }
+}

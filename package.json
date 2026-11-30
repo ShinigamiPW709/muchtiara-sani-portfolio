@@ -1,0 +1,23 @@
+{
+  "name": "muchtiara-sani-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/big-shoulders-display": "^5.2.5",
+    "@fontsource/bodoni-moda": "^5.2.5",
+    "@fontsource/newsreader": "^5.2.5",
+    "gsap": "^3.12.7",
+    "lenis": "^1.1.20"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^25.17.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+assets/
+Brochure WINGS Internship Program 2027.pdf
+.impeccable/
+scripts/
+*.rar
+*.zip
+*.log
+.DS_Store
+Thumbs.db

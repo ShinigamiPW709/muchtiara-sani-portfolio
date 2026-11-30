@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "title": "Muchtiara Sani | Information Science & Structured Data Portfolio",
+    "description": "Portfolio of Muchtiara Sani, Information Science undergraduate at UPN Veteran Jakarta. Focused on structured data, Microsoft Excel modeling, operational administration, and process analysis."
+  },
+  "nav": {
+    "name": "Muchtiara Sani",
+    "about": "About",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact",
+    "toggleLangAria": "Switch language between English and Indonesian",
+    "openMenuAria": "Open main navigation menu",
+    "closeMenuAria": "Close main navigation menu",
+    "skipLink": "Skip to main content"
+  },
+  "hero": {
+    "outlineWord": "PORTFOLIO",
+    "name": "Muchtiara Sani",
+    "tagline": "Information Science student who manages data, budgets, and operational documents into structured and efficient work systems.",
+    "subRole": "Data & Spreadsheets • Operational Administration • Process Analysis",
+    "ctaLabel": "Get In Touch",
+    "cvLabel": "Download CV (PDF)"
+  },
+  "marquee": [
+    "Documentation.",
+    "Structured Data.",
+    "Process Coordination.",
+    "Business Process Analysis.",
+    "Spreadsheet Modeling.",
+    "System Evaluation."
+  ],
+  "about": {
+    "sectionTitle": "About",
+    "leadText": "Information Science undergraduate at Universitas Pembangunan Nasional \"Veteran\" Jakarta with project experience in structured data management, budget planning, system evaluation, and operational coordination. Microsoft Excel certified at Expert level, with practical skills in pivot tables, lookups, and dashboard reporting. Experienced in preparing formal proposals, managing organizational documents, and structuring operational data to support faster and more accurate decision-making.",
+    "highlightTitle": "Why I'm a Good Fit",
+    "highlightItems": [
+      "Microsoft Excel Expert Certified: pivot tables, dashboards, and macros for operational data processing",
+      "Project budget management (IDR 7,000,000): planning, allocation, and financial reporting",
+      "Real organizational administration: formal letters, donor proposals, and accountability reports",
+      "SWOT & ADDIE analytical frameworks: system evaluation and data-driven strategic recommendations"
+    ],
+    "educationTitle": "Education",
+    "university": "Universitas Pembangunan Nasional \"Veteran\" Jakarta",
+    "major": "Information Science",
+    "period": "2024 to present",
+    "gpa": "GPA 3.77 / 4.00",
+    "courseworkTitle": "Relevant Coursework",
+    "coursework": [
+      "Informetrics",
+      "Information Retrieval",
+      "Information Architecture",
+      "Innovation Management & Information Planning",
+      "Database Management"
+    ],
+    "locationTitle": "Location",
+    "location": "West Jakarta, Indonesia",
+    "internshipNote": "Available for 6-Month University Internship (Starting Feb 2027)"
+  },
+  "projects": {
+    "sectionTitle": "Featured Projects",
+    "sectionSubtitle": "Selected case studies across process flow analysis, system mapping, budget planning, and enterprise strategic evaluation.",
+    "items": [
+      {
+        "id": "basoeki",
+        "title": "Museum Basoeki Abdullah Digital Signage",
+        "period": "Aug to Dec 2025",
+        "role": "Process Flow Analysis & System Mapping",
+        "what": "Analyzed visitor journey process flows and mapped information system architecture using Miro. Built dozens of wireframes and wayfinding system prototypes in Figma validated against field observation data, covering floor plans, transit areas, and auditorium interfaces.",
+        "outcome": "Delivered comprehensive process flow mapping validated against actual visitor journey data from the field.",
+        "tools": ["Miro", "Figma"]
+      },
+      {
+        "id": "stooday",
+        "title": "STOODAY (Study? Start From Today)",
+        "period": "Mar to Jul 2026",
+        "role": "User Needs Research & Team Project Management",
+        "what": "Conducted user needs research through structured interviews and surveys, then analyzed findings to design process flows and interactive prototypes for a study-oriented productivity app in Figma. Coordinated the team in developing the visual brand identity, including logo and mascot design.",
+        "outcome": "Produced complete research-driven mobile prototype and coordinated team deliverables on schedule.",
+        "tools": ["Figma"]
+      },
+      {
+        "id": "parenthink",
+        "title": "Parenthink App Proposal",
+        "period": "Sep 2025 to Apr 2026",
+        "role": "Budget Planning & Business Proposal Development",
+        "what": "Structured and managed a project budget of IDR 7,000,000 with detailed operational allocation for formal proposal submission. Contributed to stakeholder needs analysis and feature planning for a digital platform for parents monitoring child development.",
+        "outcome": "Finalized end-to-end funding proposal with structured and accountable operational budget allocation of IDR 7,000,000.",
+        "tools": ["Google Workspace", "Microsoft Excel"]
+      },
+      {
+        "id": "indosat",
+        "title": "Innovation Management & Information Planning, PT Indosat Ooredoo Hutchison",
+        "period": "Oct 2025",
+        "role": "System Evaluation & Strategic Analysis",
+        "what": "Observed and analyzed 12 information management and innovation products (AI, IoT, VR-based) at Indosat's Marvelous Xperience Center through direct observation and interviews. Applied ADDIE and SWOT analytical frameworks to evaluate innovation strategy and co-authored strategic recommendations.",
+        "outcome": "Co-authored strategic evaluation report presenting SWOT analysis and concrete recommendations for enterprise innovation adoption.",
+        "tools": ["Microsoft Word", "Microsoft PowerPoint"]
+      }
+    ],
+    "moreCourseworkTitle": "More Coursework & Academic Studies",
+    "moreCourseworkSubtitle": "Plain record of academic research, critical reviews, and field observations.",
+    "moreCoursework": [
+      {
+        "id": "pjbl",
+        "title": "Project-Based Learning: Educational Campaigns",
+        "period": "Apr to Jun 2025",
+        "course": "Community Communication",
+        "description": "Researched and produced visual materials for community education on digital media ethics and national character building."
+      },
+      {
+        "title": "Bibliometric Analysis Critical Review: Postoperative Pancreatic Fistula Research",
+        "period": "Jun 2026",
+        "course": "Informetrics",
+        "description": "Critically reviewed a published bibliometric study using Web of Science and Scopus data with VOSviewer network visualizations. Identified methodological limitations including database coverage, language bias, and citation window standardization, and proposed concrete improvements."
+      },
+      {
+        "title": "Kampung Lio Multicultural Heritage Collection",
+        "period": "Dec 2025",
+        "course": "Information Retrieval",
+        "description": "Conducted field observations and interviews on an information retrieval system in a digital cultural heritage archive (Olama); evaluated indexing precision, keyword query processing, and metadata structure."
+      },
+      {
+        "title": "Observation Report: Social Media Ecology at Museum Penerangan TMII",
+        "period": "Mar 2026",
+        "course": "Computer-Mediated Communication",
+        "description": "Completed field observation and a virtual interview with the museum's public relations team; co-authored a comprehensive report on content strategy, audience engagement, and communication flow."
+      }
+    ]
+  },
+  "skills": {
+    "sectionTitle": "Skills & Tools",
+    "sectionSubtitle": "Structured analytical foundations, documentation discipline, and data-driven research capabilities.",
+    "groups": [
+      {
+        "name": "Data & Spreadsheets",
+        "tools": ["Microsoft Excel", "VBA Macros", "Tableau", "KNIME"],
+        "items": [
+          "Microsoft Excel (pivot tables, VLOOKUP, Index Match, dashboards, formulas and functions, data validation)",
+          "Basic VBA macros",
+          "Tableau Desktop (basic data visualization & dashboards)",
+          "KNIME Analytics Platform"
+        ]
+      },
+      {
+        "name": "Documents & Coordination",
+        "tools": ["Microsoft Word", "Microsoft PowerPoint", "Google Workspace"],
+        "items": [
+          "Microsoft Word & Microsoft PowerPoint",
+          "Google Workspace (Docs, Sheets, Slides)",
+          "Official proposals & accountability reports",
+          "Event rundowns & operational coordination",
+          "Budget tracking & expenditure reconciliation"
+        ]
+      },
+      {
+        "name": "Analysis & Research",
+        "tools": ["Figma", "Miro", "Canva"],
+        "items": [
+          "User / stakeholder needs research & structured interviews",
+          "Process flow mapping & system analysis",
+          "Evaluation using analytical frameworks (SWOT, ADDIE)",
+          "Data visualization & findings presentation",
+          "Figma, Miro, and Canva for process mapping and visual presentation"
+        ]
+      }
+    ],
+    "workingStyleTitle": "Working Style & Collaboration",
+    "workingStyleItems": [
+      "Time management & deadline compliance",
+      "Clear written and verbal communication",
+      "Analytical thinking with structured logic",
+      "Meticulous attention to detail in datasets",
+      "Root-cause problem solving",
+      "Cross-functional team collaboration",
+      "SOP compliance and administrative procedure adherence",
+      "Careful handling of sensitive data with confidentiality"
+    ]
+  },
+  "organization": {
+    "sectionTitle": "Organization & Community",
+    "sectionSubtitle": "Leadership, public administration, and operational coordination track record (newest first).",
+    "items": [
+      {
+        "order": "01",
+        "role": "General Secretary",
+        "organization": "Karang Taruna Rusun Pulo Jahe",
+        "period": "2025 to 2026",
+        "description": "Managed organizational administration including formal invitation letters, donor proposals, and activity accountability reports. Compiled resident demographic and financial data in Microsoft Excel to streamline records and reporting."
+      },
+      {
+        "order": "02",
+        "role": "Event Coordinator",
+        "organization": "Community Service Program (Abdimas 2025)",
+        "period": "Nov to Dec 2025",
+        "description": "Coordinated a cross-functional team for a community health education event on hypertension prevention, covering logistics, scheduling, and delivery of educational materials."
+      },
+      {
+        "order": "03",
+        "role": "Event Committee",
+        "organization": "Independence Day Celebration",
+        "period": "Aug 2025",
+        "description": "Wrote the event rundown, organized competitions and community activities, coordinated venue logistics, and tracked participant registrations."
+      }
+    ]
+  },
+  "certifications": {
+    "sectionTitle": "Certifications",
+    "sectionSubtitle": "Verified training programs and assessed industry proficiencies.",
+    "items": [
+      {
+        "id": "excel",
+        "title": "Intensive 3-Week Microsoft Excel Bootcamp",
+        "issuer": "KarirNex by Ebizmark",
+        "period": "Jun 2026",
+        "badge": "Expert Proficiency",
+        "hours": "20 Training Hours",
+        "details": "Data cells and ranges, formulas and functions, VLOOKUP and Index Match, data validation, pivot tables, reporting dashboards, basic VBA macros."
+      },
+      {
+        "id": "ibmData",
+        "title": "Getting Started with Data (Earn a credential!)",
+        "issuer": "IBM SkillsBuild",
+        "period": "Aug 2026",
+        "badge": "Data Fundamentals Credential",
+        "hours": "Self-Paced Credential",
+        "details": "Data literacy, structured data concepts, data processing lifecycles, and analytical foundations for decision-making."
+      },
+      {
+        "id": "ibmTableau",
+        "title": "Introduction to Tableau Desktop",
+        "issuer": "IBM SkillsBuild",
+        "period": "Aug 2026",
+        "badge": "Data Visualization & BI",
+        "hours": "1 Training Hour",
+        "details": "Data source connections, analytical charts, interactive dashboards, and visual business reporting in Tableau Desktop."
+      },
+      {
+        "id": "ibmGranite",
+        "title": "Classifying Data Using IBM Granite",
+        "issuer": "IBM SkillsBuild",
+        "period": "Aug 2026",
+        "badge": "Data Classification & AI",
+        "hours": "1.5 Training Hours",
+        "details": "Automated data classification, information categorization workflows, and structured dataset tagging with IBM Granite."
+      },
+      {
+        "id": "canva",
+        "title": "Digital Design Training: Innovative Design with Canva Apps",
+        "issuer": "BEMP Pendidikan IPS, Universitas Negeri Jakarta",
+        "period": "Jun 2026",
+        "badge": "Digital Visual Communication",
+        "hours": "Verified Participant",
+        "details": "Integrating Canva Apps to produce structured presentation materials, community educational media, and visual document layouts."
+      }
+    ]
+  },
+  "contact": {
+    "outlineWord": "CONTACT",
+    "sectionTitle": "Get In Touch",
+    "leadText": "Available for a 6-month university internship starting February 2027, with particular interest in Human Resource Management, Procurement, and Business Analysis in the FMCG industry.",
+    "emailLabel": "Direct Email",
+    "linkedinLabel": "LinkedIn",
+    "instagramLabel": "Instagram",
+    "locationLabel": "Base Location",
+    "location": "West Jakarta, Indonesia",
+    "labels": {
+      "roleTarget": "Internship Availability",
+      "roleValue": "Feb 2027 (6 Months)",
+      "educationSummary": "UPN \"Veteran\" Jakarta, Information Science",
+      "focusDisciplines": "HR Operations, Procurement, Business Analysis"
+    },
+    "copyright": "© Muchtiara Sani. Built as a static editorial portfolio."
+  },
+  "assetsAlt": {
+    "heroBgAlt": "Motion-blur black and white urban transit streak background",
+    "heroCutoutAlt": "Portrait of Muchtiara Sani overlapping typography",
+    "aboutPortraitAlt": "Portrait photograph of Muchtiara Sani taped to editorial paper band",
+    "basoekiCoverAlt": "Digital signage interactive wayfinding wireframes for Museum Basoeki Abdullah",
+    "basoekiDetailAlt": "Detailed visitor flow and floorplan interface prototype in Figma",
+    "stoodayCoverAlt": "STOODAY study productivity app user interface screens and mobile wireframes",
+    "stoodayDetailAlt": "Brand identity mascot and interactive workflow components in Figma",
+    "parenthinkCoverAlt": "Parenthink digital parenting app proposal overview and feature architecture",
+    "parenthinkDetailAlt": "Project budget breakdown and operational milestones spreadsheet",
+    "indosatCoverAlt": "Team field observation at PT Indosat Ooredoo Hutchison Marvelous Xperience Center",
+    "indosatDetailAlt": "ADDIE and SWOT analytical framework matrix report document",
+    "pjbl1Alt": "Project-Based Learning classroom community communication session by UPNVJ students",
+    "pjbl2Alt": "Project-Based Learning exhibition booth with Information Science educational posters",
+    "orgPuloJaheAlt": "Accountability report, committee structure, and financial breakdown for Karang Taruna Rusun Pulo Jahe",
+    "orgAbdimasAlt": "Cross-functional community service event coordination on hypertension prevention",
+    "orgHutRiAlt": "Independence Day committee team photo at Rusun Pulo Jahe",
+    "certExcelAlt": "Certificate of Completion: Intensive 3-Week Microsoft Excel Bootcamp (Expert Rating)",
+    "certIbmDataAlt": "IBM SkillsBuild Certificate: Getting Started with Data",
+    "certIbmTableauAlt": "IBM SkillsBuild Certificate: Introduction to Tableau Desktop",
+    "certIbmGraniteAlt": "IBM SkillsBuild Certificate: Classifying Data Using IBM Granite",
+    "certCanvaAlt": "Certificate of Participation: Innovative Design with Canva Apps (UNJ)",
+    "ogImageAlt": "Muchtiara Sani | Personal Portfolio in Information Science, Excel, and Documentation"
+  }
+}

@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Muchtiara Sani | Information Science &amp; Structured Data Portfolio
+    </title>
+    <meta
+      name="description"
+      content="Portfolio of Muchtiara Sani, Information Science undergraduate at UPN Veteran Jakarta. Focused on structured data, Microsoft Excel modeling, operational administration, and process analysis."
+    />
+    <meta name="theme-color" content="#7B1C24" />
+    <meta name="author" content="Muchtiara Sani" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Muchtiara Sani | Information Science &amp; Structured Data Portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Portfolio of Muchtiara Sani, Information Science undergraduate at UPN Veteran Jakarta. Focused on structured data, Microsoft Excel modeling, operational administration, and process analysis."
+    />
+    <meta property="og:image" content="./images/og-image.jpg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Muchtiara Sani | Information Science &amp; Structured Data Portfolio"
+    />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Muchtiara Sani, Information Science undergraduate at UPN Veteran Jakarta."
+    />
+    <meta name="twitter:image" content="./images/og-image.jpg" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  </head>
+  <body>
+    <!-- Skip to main content landmark for accessibility -->
+    <a href="#main-content" class="skip-link" id="skip-link"
+      >Skip to main content</a
+    >
+
+    <!-- Film grain overlay -->
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- Navigation Header -->
+    <header class="site-header" role="banner">
+      <div class="nav-container">
+        <a
+          href="#hero"
+          class="nav-brand"
+          aria-label="Muchtiara Sani Portfolio Home"
+        >
+          <span>Muchtiara Sani</span>
+        </a>
+
+        <nav class="nav-desktop" role="navigation" aria-label="Main Navigation">
+          <ul class="nav-links">
+            <li>
+              <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+            </li>
+            <li>
+              <a href="#projects" class="nav-link" data-i18n="nav.projects"
+                >Projects</a
+              >
+            </li>
+            <li>
+              <a href="#skills" class="nav-link" data-i18n="skills.sectionTitle"
+                >Skills</a
+              >
+            </li>
+            <li>
+              <a href="#experience" class="nav-link" data-i18n="nav.experience"
+                >Experience</a
+              >
+            </li>
+            <li>
+              <a href="#contact" class="nav-link" data-i18n="nav.contact"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <!-- EN / ID Bilingual Toggle -->
+          <button
+            id="lang-toggle-btn"
+            class="lang-toggle"
+            role="switch"
+            aria-checked="false"
+            aria-label="Switch language between English and Indonesian"
+          >
+            <span class="lang-option active" data-lang="en">EN</span>
+            <span class="lang-option" data-lang="id">ID</span>
+          </button>
+
+          <!-- Mobile Menu Hamburger -->
+          <button
+            id="menu-toggle-btn"
+            class="menu-toggle"
+            aria-label="Open main navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav-menu"
+          >
+            <span class="menu-toggle-bar"></span>
+            <span class="menu-toggle-bar"></span>
+            <span class="menu-toggle-bar"></span>
+          </button>
+        </div>
+      </div>
+      <div class="scroll-progress-track" aria-hidden="true">
+        <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer Menu Overlay -->
+    <div
+      id="mobile-nav-menu"
+      class="mobile-nav"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Navigation Menu"
+    >
+      <ul class="mobile-nav-links">
+        <li>
+          <a href="#about" class="mobile-nav-link" data-i18n="nav.about"
+            >About</a
+          >
+        </li>
+        <li>
+          <a href="#projects" class="mobile-nav-link" data-i18n="nav.projects"
+            >Projects</a
+          >
+        </li>
+        <li>
+          <a
+            href="#skills"
+            class="mobile-nav-link"
+            data-i18n="skills.sectionTitle"
+            >Skills</a
+          >
+        </li>
+        <li>
+          <a
+            href="#experience"
+            class="mobile-nav-link"
+            data-i18n="nav.experience"
+            >Experience</a
+          >
+        </li>
+        <li>
+          <a href="#contact" class="mobile-nav-link" data-i18n="nav.contact"
+            >Contact</a
+          >
+        </li>
+      </ul>
+      <div class="mobile-nav-meta">
+        <p style="color: var(--grey-300); font-size: 0.9rem">Muchtiara Sani</p>
+        <p
+          style="color: var(--maroon-text); font-size: 0.85rem"
+          data-i18n="contact.location"
+        >
+          West Jakarta, Indonesia
+        </p>
+      </div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main id="main-content" role="main">
+      <!-- 1. HERO SECTION -->
+      <section id="hero" class="hero-section" aria-label="Introduction">
+        <div class="hero-backdrop" aria-hidden="true">
+          <img
+            id="hero-bg-img"
+            class="hero-bg-img"
+            src="./images/hero-bg.jpg"
+            alt=""
+            width="2400"
+            height="1350"
+            loading="eager"
+            fetchpriority="high"
+          />
+          <div id="hero-ambient-glow" class="hero-ambient-glow"></div>
+          <div class="hero-backdrop-gradient"></div>
+        </div>
+
+        <div class="hero-container">
+          <div class="hero-display-wrapper">
+            <div
+              id="hero-display-word"
+              class="hero-display-word"
+              data-i18n="hero.outlineWord"
+            >
+              PORTOFOLIO
+            </div>
+
+            <div class="hero-cutout-container">
+              <img
+                id="hero-cutout-img"
+                class="hero-cutout-img"
+                src="./images/hero-cutout.png"
+                alt="Portrait of Muchtiara Sani overlapping typography"
+                width="1000"
+                height="800"
+                loading="eager"
+              />
+            </div>
+
+            <div
+              id="hero-display-word-front"
+              class="hero-display-word hero-display-word-front"
+              aria-hidden="true"
+              data-i18n="hero.outlineWord"
+            >
+              PORTFOLIO
+            </div>
+          </div>
+
+          <div class="hero-meta-block">
+            <div>
+              <h1 id="hero-name" class="hero-name" data-i18n="hero.name">
+                Muchtiara Sani
+              </h1>
+              <p
+                id="hero-subrole"
+                class="hero-subrole"
+                data-i18n="hero.subRole"
+              >
+                Data &amp; Spreadsheets • Operational Administration • Process
+                Analysis
+              </p>
+            </div>
+            <div>
+              <p
+                id="hero-tagline"
+                class="hero-tagline"
+                data-i18n="hero.tagline"
+              >
+                Information Science student who manages data, budgets, and
+                operational documents into structured and efficient work
+                systems.
+              </p>
+              <div class="hero-cta-group">
+                <a
+                  id="hero-cta-btn"
+                  href="#contact"
+                  class="cta-btn"
+                  data-i18n="hero.ctaLabel"
+                  >Get In Touch</a
+                >
+                <a
+                  id="hero-cv-btn"
+                  href="#"
+                  class="cta-btn cta-btn-secondary"
+                  data-i18n="hero.cvLabel"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  download
+                  hidden
+                  >Download CV (PDF)</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. CAPABILITY INDEX STRIP -->
+      <div class="capability-strip" aria-label="Core Focus Disciplines">
+        <ul id="capability-list" class="capability-list">
+          <!-- Injected via TypeScript -->
+        </ul>
+      </div>
+
+      <!-- 3. ABOUT SECTION -->
+      <section
+        id="about"
+        class="about-section"
+        aria-label="About Muchtiara Sani"
+      >
+        <div class="about-band">
+          <div class="about-container">
+            <div class="about-photo-wrapper">
+              <div class="taped-photo-card">
+                <div
+                  class="tape-strip tape-top-center"
+                  aria-hidden="true"
+                ></div>
+                <img
+                  id="about-portrait-img"
+                  class="about-photo-img"
+                  src="./images/about-portrait.jpg"
+                  alt="Portrait of Muchtiara Sani"
+                  width="1200"
+                  height="1500"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            <div class="about-content">
+              <h2 class="section-title" data-i18n="about.sectionTitle">
+                About
+              </h2>
+              <p id="about-lead" class="about-lead" data-i18n="about.leadText">
+                Information Science undergraduate at Universitas Pembangunan
+                Nasional "Veteran" Jakarta with project experience in structured
+                data management, budget planning, system evaluation, and
+                operational coordination. Microsoft Excel certified at Expert
+                level, with practical skills in pivot tables, lookups, and
+                dashboard reporting. Experienced in preparing formal proposals,
+                managing organizational documents, and structuring operational
+                data to support faster and more accurate decision-making.
+              </p>
+
+              <div class="about-highlight-box">
+                <h3 data-i18n="about.highlightTitle">Why I'm a Good Fit</h3>
+                <ul id="about-highlight-list" class="about-highlight-list">
+                  <!-- Injected via TypeScript -->
+                </ul>
+              </div>
+
+              <div class="about-meta-grid">
+                <div class="about-meta-group">
+                  <h3 data-i18n="about.educationTitle">Education</h3>
+                  <p id="about-university" data-i18n="about.university">
+                    Universitas Pembangunan Nasional "Veteran" Jakarta
+                  </p>
+                  <p id="about-major-period">
+                    Information Science, 2024 to present
+                  </p>
+                  <p
+                    id="about-gpa"
+                    style="
+                      color: var(--white);
+                      font-weight: 600;
+                      margin-top: 0.25rem;
+                    "
+                    data-i18n="about.gpa"
+                  >
+                    GPA 3.77 / 4.00
+                  </p>
+                </div>
+
+                <div class="about-meta-group">
+                  <h3 data-i18n="about.courseworkTitle">Relevant Coursework</h3>
+                  <ul id="about-coursework-list" class="about-coursework-list">
+                    <!-- Injected via TypeScript -->
+                  </ul>
+                </div>
+
+                <div class="about-meta-group">
+                  <h3 data-i18n="about.locationTitle">Location</h3>
+                  <p id="about-location" data-i18n="about.location">
+                    West Jakarta, Indonesia
+                  </p>
+                  <p
+                    style="
+                      margin-top: 0.5rem;
+                      font-size: 0.88rem;
+                      color: var(--paper);
+                    "
+                    data-i18n="about.internshipNote"
+                  >
+                    Available for 6-Month University Internship (Starting Feb
+                    2027)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. PROJECTS SECTION -->
+      <section
+        id="projects"
+        class="projects-section"
+        aria-label="Featured Projects & Case Studies"
+      >
+        <div class="projects-header">
+          <h2 class="section-title" data-i18n="projects.sectionTitle">
+            Featured Projects
+          </h2>
+          <p class="section-subtitle" data-i18n="projects.sectionSubtitle">
+            Selected case studies across process flow analysis, system mapping,
+            budget planning, and enterprise strategic evaluation.
+          </p>
+        </div>
+
+        <div id="featured-projects-list" class="projects-list">
+          <!-- Injected via TypeScript: 4 Featured Case Studies -->
+        </div>
+
+        <!-- More Coursework Plain List -->
+        <div class="coursework-section">
+          <h3
+            class="section-title"
+            style="font-size: clamp(1.8rem, 4vw, 2.5rem)"
+            data-i18n="projects.moreCourseworkTitle"
+          >
+            More Coursework &amp; Academic Studies
+          </h3>
+          <p
+            class="section-subtitle"
+            data-i18n="projects.moreCourseworkSubtitle"
+          >
+            Plain record of academic research, critical reviews, and field
+            observations.
+          </p>
+
+          <div id="coursework-grid" class="coursework-grid">
+            <!-- Injected via TypeScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. SKILLS & TOOLS SECTION -->
+      <section id="skills" class="skills-section" aria-label="Skills and Tools">
+        <h2 class="section-title" data-i18n="skills.sectionTitle">
+          Skills &amp; Tools
+        </h2>
+        <p class="section-subtitle" data-i18n="skills.sectionSubtitle">
+          Structured analytical foundations, documentation discipline, and
+          data-driven research capabilities.
+        </p>
+
+        <div id="skills-grid" class="skills-grid">
+          <!-- Injected via TypeScript: 3 Grouped Columns -->
+        </div>
+
+        <div class="working-style-block">
+          <h3 class="working-style-title" data-i18n="skills.workingStyleTitle">
+            Working Style &amp; Collaboration
+          </h3>
+          <ul id="working-style-grid" class="working-style-grid">
+            <!-- Injected via TypeScript -->
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. ORGANIZATION & COMMUNITY TIMELINE -->
+      <section
+        id="experience"
+        class="org-section"
+        aria-label="Organization and Leadership Experience"
+      >
+        <h2 class="section-title" data-i18n="organization.sectionTitle">
+          Organization &amp; Community
+        </h2>
+        <p class="section-subtitle" data-i18n="organization.sectionSubtitle">
+          Leadership, public administration, and operational coordination track
+          record (newest first).
+        </p>
+
+        <div id="timeline-list" class="timeline-list">
+          <!-- Injected via TypeScript: 01, 02, 03 Sequence -->
+        </div>
+      </section>
+
+      <!-- 7. CERTIFICATIONS GALLERY WALL -->
+      <section
+        id="certifications"
+        class="cert-section"
+        aria-label="Certifications"
+      >
+        <h2 class="section-title" data-i18n="certifications.sectionTitle">
+          Certifications
+        </h2>
+        <p class="section-subtitle" data-i18n="certifications.sectionSubtitle">
+          Verified training programs and assessed industry proficiencies.
+        </p>
+
+        <div id="cert-gallery-wall" class="cert-gallery-wall">
+          <!-- Injected via TypeScript: Excel Bootcamp & UI/UX Design -->
+        </div>
+      </section>
+
+      <!-- 8. CONTACT SECTION -->
+      <section
+        id="contact"
+        class="contact-section"
+        aria-label="Contact Information"
+      >
+        <div
+          class="contact-display-word"
+          aria-hidden="true"
+          data-i18n="contact.outlineWord"
+        >
+          CONTACT
+        </div>
+
+        <div class="contact-container">
+          <div class="contact-info">
+            <h2 class="section-title" data-i18n="contact.sectionTitle">
+              Get In Touch
+            </h2>
+            <p
+              id="contact-lead"
+              class="contact-lead"
+              data-i18n="contact.leadText"
+            >
+              Available for a 6-month university internship starting February
+              2027, with particular interest in Human Resource Management,
+              Procurement, and Business Analysis in the FMCG industry.
+            </p>
+
+            <div class="contact-links">
+              <div class="contact-item">
+                <span class="contact-item-label" data-i18n="contact.emailLabel"
+                  >Direct Email</span
+                >
+                <a
+                  id="contact-email-link"
+                  class="contact-item-val"
+                  href="mailto:muchtiarasani@gmail.com"
+                  >muchtiarasani@gmail.com</a
+                >
+              </div>
+
+              <div id="contact-linkedin-item" class="contact-item">
+                <span
+                  class="contact-item-label"
+                  data-i18n="contact.linkedinLabel"
+                  >LinkedIn</span
+                >
+                <a
+                  id="contact-linkedin-link"
+                  class="contact-item-val"
+                  href="https://www.linkedin.com/in/muchtiara-sani"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >www.linkedin.com/in/muchtiara-sani</a
+                >
+              </div>
+
+              <div id="contact-instagram-item" class="contact-item">
+                <span
+                  class="contact-item-label"
+                  data-i18n="contact.instagramLabel"
+                  >Instagram</span
+                >
+                <a
+                  id="contact-instagram-link"
+                  class="contact-item-val"
+                  href="https://instagram.com/ssann0__0"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >@ssann0__0</a
+                >
+              </div>
+
+              <div class="contact-item">
+                <span
+                  class="contact-item-label"
+                  data-i18n="contact.locationLabel"
+                  >Base Location</span
+                >
+                <p
+                  class="contact-item-val"
+                  style="font-style: normal; font-size: 1.4rem"
+                  data-i18n="contact.location"
+                >
+                  West Jakarta, Indonesia
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-meta-card">
+            <div class="tape-strip tape-top-right" aria-hidden="true"></div>
+            <h3 data-i18n="contact.labels.roleTarget">
+              Internship Availability
+            </h3>
+            <ul class="contact-meta-list">
+              <li>
+                <span class="meta-k">Timeline</span>
+                <span class="meta-v" data-i18n="contact.labels.roleValue"
+                  >Feb 2027 (6 Months)</span
+                >
+              </li>
+              <li>
+                <span class="meta-k">Institution</span>
+                <span class="meta-v" data-i18n="contact.labels.educationSummary"
+                  >UPN "Veteran" Jakarta, Information Science</span
+                >
+              </li>
+              <li>
+                <span class="meta-k">Focus Disciplines</span>
+                <span class="meta-v" data-i18n="contact.labels.focusDisciplines"
+                  >HR Operations, Procurement, Business Analysis</span
+                >
+              </li>
+              <li>
+                <span class="meta-k">Location Status</span>
+                <span class="meta-v" data-i18n="contact.location"
+                  >West Jakarta, Indonesia</span
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-container">
+        <p id="footer-copy" class="footer-copy" data-i18n="contact.copyright">
+          © Muchtiara Sani. Built as a static editorial portfolio.
+        </p>
+        <p class="footer-privacy">
+          West Jakarta, Indonesia • Confidential academic portfolio
+        </p>
+      </div>
+    </footer>
+
+    <!-- Application Script -->
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
